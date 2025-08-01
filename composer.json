@@ -1,0 +1,28 @@
+{
+    "name": "watcharakon-p/laravel-creator-updater",
+    "description": "A Laravel package to automatically set created_by and updated_by fields.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "WatcharakonP\\LaravelCreatorUpdater\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "WatcharakonP\\LaravelCreatorUpdater\\LaravelCreatorUpdaterServiceProvider"
+            ]
+        }
+    },
+    "authors": [
+        {
+            "name": "Watcharakon Paleekan",
+            "email": "watcharakonarm@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/database": "^10.0|^11.0"
+    }
+}
